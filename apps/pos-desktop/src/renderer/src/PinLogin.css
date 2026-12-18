@@ -1,0 +1,94 @@
+.pin-login-shell {
+  display: grid;
+  min-height: 100%;
+  padding: 24px;
+  background: #f3f5f4;
+  place-items: center;
+}
+
+.pin-login-card {
+  display: grid;
+  width: min(100%, 360px);
+  gap: 10px;
+  padding: 28px;
+  background: #fff;
+  border: 1px solid #e2e6e3;
+  border-radius: 10px;
+  box-shadow: 0 10px 30px rgb(29 39 34 / 6%);
+}
+
+.pin-login-brand {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin-bottom: 14px;
+}
+
+.pin-login-mark {
+  display: grid;
+  width: 30px;
+  height: 30px;
+  color: #fff;
+  background: var(--brand);
+  border-radius: 7px;
+  font-size: 21px;
+  font-weight: 700;
+  line-height: 1;
+  place-items: center;
+}
+
+.pin-login-brand strong {
+  color: #1d2722;
+  font-size: 17px;
+  font-weight: 650;
+  letter-spacing: -0.3px;
+}
+
+.pin-login-card h1 {
+  margin: 0;
+  color: #1d2722;
+  font-size: 21px;
+  font-weight: 600;
+  letter-spacing: -0.3px;
+}
+
+.pin-login-description {
+  margin: 0 0 6px;
+  color: #69746e;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.pin-login-label {
+  color: #4d5952;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.pin-login-input {
+  height: 44px;
+  font-size: 18px;
+  letter-spacing: 8px;
+  text-align: center;
+}
+
+.pin-login-error {
+  font-size: 12px;
+}
+
+.pin-login-submit {
+  height: 40px;
+  gap: 7px;
+  margin-top: 2px;
+  font-size: 13px;
+}
+
+.pin-login-spinner {
+  animation: pin-login-spin 900ms linear infinite;
+}
+
+@keyframes pin-login-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
